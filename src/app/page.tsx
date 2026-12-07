@@ -81,8 +81,8 @@ export default function HomePage() {
           <Image
             src="/Profile.jpeg"
             alt="Klecianny Melo"
-            width={300}
-            height={300}
+            width={250}
+            height={250}
             className="rounded-full object-cover ring-4 ring-[#68a60a] dark:ring-[#acf328] transition-all"
           />
         </div>
